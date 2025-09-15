@@ -167,16 +167,6 @@ networks:
 
 ---
 
-## Why This is a Portfolio Project
-This project is a practical showcase of multiple skills:  
-- **Docker & Containerization** – Running services in isolated environments.  
-- **Networking** – Connecting multiple services via Docker networks.  
-- **Datacenter Concepts** – Web server, database, file hosting, monitoring.  
-- **Cloud Deployment** – Hosting on Azure VM for real-world accessibility.  
-- **Automation** – Defining the whole system in YAML (docker-compose).  
-
----
-
 ## Conclusion
 This project replicates the foundation of a real datacenter environment.  
 I have successfully demonstrated skills in containerization, networking, databases, cloud hosting, and monitoring.  
