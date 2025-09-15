@@ -1,0 +1,54 @@
+services:
+  web:
+    image: nginx:latest
+    container_name: web-server
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/usr/share/nginx/html:ro
+    networks:
+      - datacenter
+
+  db:
+    image: mysql:8
+    container_name: mysql-db
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: appdb
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: apppass
+    volumes:
+      - db_data:/var/lib/mysql
+    networks:
+      - datacenter
+
+  file:
+    image: nextcloud
+    container_name: nextcloud
+    ports:
+      - "8081:80"
+    volumes:
+      - nextcloud_data:/var/www/html
+    networks:
+      - datacenter
+    depends_on:
+      - db
+
+  grafana:
+    image: grafana/grafana
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    networks:
+      - datacenter
+
+volumes:
+  db_data:
+  nextcloud_data:
+
+networks:
+  datacenter:
+    driver: bridge
