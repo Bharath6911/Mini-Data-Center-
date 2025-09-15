@@ -36,6 +36,7 @@ Below is the architecture diagram of the Mini Data Center setup:
 - Runs on port **8080**.  
 - Hosts static web content from the `html` folder.  
 - Demonstrates how web servers deliver applications inside a datacenter.
+  
  ![Nginx](img/nginx.png)
 
 ### 2. MySQL (Database)
@@ -48,6 +49,7 @@ Below is the architecture diagram of the Mini Data Center setup:
 - Provides cloud storage and collaboration platform.  
 - Connected to MySQL database for persistent storage.  
 - Simulates internal enterprise file sharing in a datacenter.
+
  ![Nextcloud](img/nextcloud.png)
 
 ### 4. Grafana (Monitoring)
@@ -55,6 +57,7 @@ Below is the architecture diagram of the Mini Data Center setup:
 - Provides monitoring dashboards.  
 - Can connect to multiple data sources (including MySQL).  
 - Essential for observing system health and metrics.
+  
  ![Grafana](img/grafana.png)
 
 ---
