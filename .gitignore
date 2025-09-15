@@ -1,0 +1,4 @@
+db_data/
+nextcloud_data/
+*.log
+.env
