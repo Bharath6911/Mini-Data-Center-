@@ -24,6 +24,12 @@ This transition not only fixed issues but also gave me exposure to cloud infrast
 
 ---
 
+## Prerequisite
+- Azure account or you can use personal laptop to work on least minimum hardware resourse also it will work
+- yaml file for docker-compose 
+
+---
+
 ## Architecture
 Below is the architecture diagram of the Mini Data Center setup:
 
